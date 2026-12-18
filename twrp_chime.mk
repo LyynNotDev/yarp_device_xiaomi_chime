@@ -35,4 +35,4 @@ PRODUCT_MODEL := SM6115
 PRODUCT_MANUFACTURER := Xiaomi
 
 # TWRP version information
-TW_DEVICE_VERSION := mrtproject
+TW_DEVICE_VERSION := LyynPrjkt
