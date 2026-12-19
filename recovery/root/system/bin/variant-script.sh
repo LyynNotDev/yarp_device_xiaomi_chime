@@ -24,9 +24,9 @@ load_variant() {
     set_prop ro.product.model            "$2"
     set_prop ro.product.product.brand    "$3"
     set_prop ro.product.name             "$4"
-    set_prop ro.build.product            "$4"
+    set_prop ro.build.product            "chime"
     set_prop ro.product.device           "$4"
-    set_prop ro.product.board            "$4"
+    set_prop ro.product.board            "chime"
     set_prop ro.vendor.product.device    "$4"
 }
 

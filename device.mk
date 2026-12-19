@@ -57,6 +57,7 @@ TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/recovery/root/system/etc/recovery.fstab
 # TWRP specific flags
 TW_THEME := portrait_hdpi
 RECOVERY_SDCARD_ON_DATA := true
+TW_EXCLUDE_DEFAULT_USB_INIT := true
 TARGET_RECOVERY_QCOM_RTC_FIX := true
 TW_EXTRA_LANGUAGES := true
 TW_INCLUDE_NTFS_3G := true
@@ -80,3 +81,9 @@ TW_OVERRIDE_SYSTEM_PROPS := \
 TW_OVERRIDE_PROPS_ADDITIONAL_PARTITIONS := "/product /vendor"
 TW_SYSTEM_BUILD_PROP_ADDITIONAL_PATHS := "etc/build.prop"
 
+
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
+    persist.sys.timezone=Asia/Jakarta \
+    sys.usb.controller=4e00000.dwc3 \
+    vendor.gatekeeper.disable_spu=true \
+    fbe.metadata.wrappedkey=true

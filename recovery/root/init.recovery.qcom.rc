@@ -47,6 +47,10 @@ on fs
     symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
 
 on boot
+    mkdir /storage/emulated 0755 root root
+    symlink /data/media/0 /storage/emulated/0
+    mkdir /storage/self 0755 root root
+    symlink /data/media/0 /storage/self/primary
     chmod 755 /system/bin/variant-script.sh
     chmod 755 /system/bin/overrideprops.sh
     start variant-script

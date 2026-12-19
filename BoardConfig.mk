@@ -87,7 +87,7 @@ BOARD_PREBUILT_DTBIMAGE_DIR := $(DEVICE_PATH)/prebuilt/dtbdir
 
 # AVB (Android Verified Boot)
 BOARD_AVB_ENABLE := true
-BOARD_AVB_ROLLBACK_INDEX := $(PLATFORM_SECURITY_PATCH_TIMESTAMP)
+BOARD_AVB_ROLLBACK_INDEX := 1
 BOARD_AVB_RECOVERY_KEY_PATH := external/avb/test/data/testkey_rsa4096.pem
 BOARD_AVB_RECOVERY_ALGORITHM := SHA256_RSA4096
 BOARD_AVB_RECOVERY_ROLLBACK_INDEX := 1
@@ -119,6 +119,7 @@ BOARD_ROOT_EXTRA_FOLDERS := \
     bluetooth \
     dsp \
     firmware \
+    vendor/firmware_mnt \
     persist \
     odm \
     odm_dlkm \
