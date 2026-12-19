@@ -76,5 +76,7 @@ TW_INCLUDE_FASTBOOTD := true
 
 # System properties override
 TW_OVERRIDE_SYSTEM_PROPS := \
-    "ro.build.fingerprint=ro.system.build.fingerprint;ro.build.version.incremental"
+    "ro.vendor.build.fingerprint=ro.vendor.build.fingerprint;ro.build.fingerprint=ro.vendor.build.fingerprint;ro.system.build.fingerprint=ro.vendor.build.fingerprint;ro.product.build.fingerprint=ro.vendor.build.fingerprint;ro.build.version.incremental=ro.vendor.build.version.incremental"
+TW_OVERRIDE_PROPS_ADDITIONAL_PARTITIONS := "/product /vendor"
+TW_SYSTEM_BUILD_PROP_ADDITIONAL_PATHS := "etc/build.prop"
 
