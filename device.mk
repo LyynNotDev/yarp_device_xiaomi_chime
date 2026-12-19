@@ -90,5 +90,6 @@ TW_SYSTEM_BUILD_PROP_ADDITIONAL_PATHS := "etc/build.prop"
 PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
     persist.sys.timezone=Asia/Jakarta \
     sys.usb.controller=4e00000.dwc3 \
+    sys.usb.configfs=1 \
     vendor.gatekeeper.disable_spu=true \
     fbe.metadata.wrappedkey=true

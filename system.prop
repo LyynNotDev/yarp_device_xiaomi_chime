@@ -5,6 +5,7 @@ ro.board.platform=bengal
 
 # USB Configuration
 sys.usb.controller=4e00000.dwc3
+sys.usb.configfs=1
 sys.usb.rndis.func.name=rndis_bam
 sys.usb.rmnet.func.name=rmnet_bam
 persist.sys.isUsbOtgEnabled=true
